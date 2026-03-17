@@ -1,8 +1,8 @@
-# 🚀 n8n LinkedIn Post & Image Generator
+# n8n LinkedIn Post & Image Generator
 
 This repository contains an automated workflow built with **n8n** that generates high-quality LinkedIn posts and images using AI.
 
-## 📌 Overview
+## Overview
 
 The workflow collects user input through a form and transforms it into a **concise, professional LinkedIn post** along with a **relevant AI-generated image**.
 
@@ -10,7 +10,7 @@ It is designed to help entrepreneurs, creators, and professionals create engagin
 
 ---
 
-## ⚙️ Features
+## Features
 
 - 📝 Form-based input collection  
 - 🤖 AI-powered LinkedIn post generation  
@@ -20,7 +20,7 @@ It is designed to help entrepreneurs, creators, and professionals create engagin
 
 ---
 
-## 🛠️ How It Works
+## How It Works
 
 1. User fills out a form  
 2. Data is sent to the workflow  
@@ -32,13 +32,13 @@ It is designed to help entrepreneurs, creators, and professionals create engagin
 
 ---
 
-## 📂 Files
+## Files
 
 - `LinkedIn Post & Image Generator (2).json` → Main n8n workflow file  
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Import the workflow into n8n  
 2. Set up your credentials (OpenAI, etc.)  
@@ -47,14 +47,14 @@ It is designed to help entrepreneurs, creators, and professionals create engagin
 
 ---
 
-## 🔐 Security Note
+## Security Note
 
 ⚠️ Do NOT include API keys in this repository.  
 Always use n8n credential manager to store sensitive data.
 
 ---
 
-## 💡 Use Cases
+## Use Cases
 
 - Personal branding  
 - Startup founders  
